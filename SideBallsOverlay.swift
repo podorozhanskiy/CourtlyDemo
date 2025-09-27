@@ -1,0 +1,2 @@
+import SwiftUI
+struct SideBallsOverlay: View { let sport: Sport; let offset: CGFloat; var body: some View { let rotation = Angle(degrees: Double(offset) * 0.2); ZStack{ VStack{ Spacer(); HStack{ Image(sport.ballImageName).resizable().frame(width:42, height:42).rotationEffect(rotation).opacity(0.9).padding(.leading,4); Spacer(); Image(sport.ballImageName).resizable().frame(width:42, height:42).rotationEffect(Angle(degrees: -rotation.degrees)).opacity(0.9).padding(.trailing,4) }.padding(.bottom,24) } }.allowsHitTesting(false) } }
